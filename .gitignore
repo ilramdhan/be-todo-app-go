@@ -1,0 +1,9 @@
+# Go build files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go vendor directory
+/vendor/
